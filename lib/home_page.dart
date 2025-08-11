@@ -64,7 +64,7 @@ class HomePage extends StatelessWidget {
                   _buildGameCard(
                     context,
                     title: 'Period Calendar',
-                    imagePath: 'assets/images/placeholder_icon_1.png',
+                    imagePath: 'assets/launcher_icon.png',
                     onTap: () {
                       // TODO: Navigate to Period Calendar game
                     },
@@ -72,7 +72,7 @@ class HomePage extends StatelessWidget {
                   _buildGameCard(
                     context,
                     title: 'Tetris',
-                    imagePath: 'assets/images/placeholder_icon_2.png',
+                    imagePath: 'assets/launcher_icon.png',
                     onTap: () {
                       // TODO: Navigate to Tetris game
                     },
@@ -80,7 +80,7 @@ class HomePage extends StatelessWidget {
                   _buildGameCard(
                     context,
                     title: 'Bounce',
-                    imagePath: 'assets/images/placeholder_icon_3.png',
+                    imagePath: 'assets/launcher_icon.png',
                     onTap: () {
                       // TODO: Navigate to Bounce game
                     },
@@ -98,7 +98,8 @@ class HomePage extends StatelessWidget {
     return Card(
       elevation: 8,
       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(15)),
-      margin: const EdgeInsets.symmetric(vertical: 10),
+      margin: const EdgeInsets.symmetric(vertical: 10
+      ),
       child: ListTile(
  leading: Image.asset(imagePath, width: 40, height: 40),
         title: Text(

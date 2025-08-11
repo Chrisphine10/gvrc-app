@@ -63,7 +63,6 @@ flutter:
   #   - images/a_dot_burr.jpeg
   #   - images/a_dot_ham.jpegassets:
   assets:
-    - assets/images/placeholder_icon_1.png
     - assets/images/placeholder_icon_2.png
     - assets/images/placeholder_icon_3.png
 
